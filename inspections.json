@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T10:25:52+00:00",
+  "generated_at": "2026-12-02T12:53:44+00:00",
   "source": "https://houston-tx.healthinspections.us/media/search.cfm",
-  "inspection_count": 2096,
-  "grease_trap_count": 1063,
-  "record_count": 3159,
+  "inspection_count": 2100,
+  "grease_trap_count": 1065,
+  "record_count": 3165,
   "campus_count": 471,
-  "violation_count": 3008,
+  "violation_count": 3011,
   "inspections": [
     {
       "inspection_id": "BD1009DE-D5B5-5F7F-F9EEBFDF2E9F8AA5",
@@ -1369,6 +1369,45 @@
       "violations": []
     },
     {
+      "inspection_id": "87BC2260-C49B-D31A-C5061CC2BEE75B48",
+      "record_type": "inspection",
+      "facility_id": "65",
+      "campus": "WOLFE ELEMENTARY SCHOOL",
+      "address": "502 ADDICKS HOWELL RD HOUSTON TX",
+      "zip": "77079",
+      "site": "PREMISES",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "Elementary",
+      "violations": []
+    },
+    {
+      "inspection_id": "8795F79B-BE76-ECB2-FE4F7CF625471A88",
+      "record_type": "inspection",
+      "facility_id": "65",
+      "campus": "WOLFE ELEMENTARY SCHOOL",
+      "address": "502 ADDICKS HOWELL RD HOUSTON TX",
+      "zip": "77079",
+      "site": "KITCHEN",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "Elementary",
+      "violations": []
+    },
+    {
+      "inspection_id": "87957758-0281-9314-06DE38108D796EAD",
+      "record_type": "grease_trap",
+      "facility_id": "65",
+      "campus": "WOLFE ELEMENTARY SCHOOL",
+      "address": "502 ADDICKS HOWELL RD HOUSTON TX",
+      "zip": "77079",
+      "site": "FOG 203284",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "Elementary",
+      "violations": []
+    },
+    {
       "inspection_id": "893230AE-E307-D85D-20FCB57B72408BC4",
       "record_type": "inspection",
       "facility_id": "3E97FCFE-C4DB-7243-6C9D6EFD469ECF77",
@@ -1499,6 +1538,64 @@
         {
           "no": 1,
           "item": "Houston Ordinance Violation: 6-202.16",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        }
+      ]
+    },
+    {
+      "inspection_id": "8C093074-0A6B-10FF-00A0A580DF224734",
+      "record_type": "inspection",
+      "facility_id": "11650",
+      "campus": "STRATFORD SR HIGH SCHOOL",
+      "address": "14555 FERN HOUSTON TX",
+      "zip": "77079",
+      "site": "Premises",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "High School",
+      "violations": []
+    },
+    {
+      "inspection_id": "8B761D0F-B5C1-7552-9DF38DD68FB29813",
+      "record_type": "grease_trap",
+      "facility_id": "11650",
+      "campus": "STRATFORD SR HIGH SCHOOL",
+      "address": "14555 FERN HOUSTON TX",
+      "zip": "77079",
+      "site": "FOG 207833 - Cafeteria",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "High School",
+      "violations": []
+    },
+    {
+      "inspection_id": "8B59E974-D5A4-FDB3-BCFF6CA4E71ED2A9",
+      "record_type": "inspection",
+      "facility_id": "11650",
+      "campus": "STRATFORD SR HIGH SCHOOL",
+      "address": "14555 FERN HOUSTON TX",
+      "zip": "77079",
+      "site": "Kitchen",
+      "date": "2026-11-04",
+      "status": "OPEN",
+      "level": "High School",
+      "violations": [
+        {
+          "no": 1,
+          "item": "Houston Ordinance Violation: 2-402.11",
+          "status": "Violation Corrected On Site Repeat",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 2,
+          "item": "Houston Ordinance Violation: 4-501.15(A)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 3,
+          "item": "Houston Ordinance Violation: 6-303.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -6643,15 +6740,15 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
-          "item": "Houston Ordinance Violation: 5-501.113",
-          "status": "Violation Corrected On Site",
+          "no": 50,
+          "item": "Houston Ordinance Violation: 5-501.114",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 5-501.114",
-          "status": "Violation",
+          "no": 51,
+          "item": "Houston Ordinance Violation: 5-501.113",
+          "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -6702,25 +6799,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 55,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-203.14(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 49,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-101.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -6890,14 +6987,14 @@
         },
         {
           "no": 5,
-          "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation Repeat",
+          "item": "Houston Ordinance Violation: 6-501.16",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 6,
-          "item": "Houston Ordinance Violation: 6-501.16",
-          "status": "Violation",
+          "item": "Houston Ordinance Violation: 6-501.11",
+          "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -6986,26 +7083,26 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 54,
-          "item": "Houston Ordinance Violation: 2-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-301.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 32,
           "item": "Houston Ordinance Violation: 3-302.12",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 46,
+          "item": "Houston Ordinance Violation: 2-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -7077,38 +7174,38 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 54,
+          "no": 9,
           "item": "Houston Ordinance Violation: 4-602.11(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-203.14(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 6-501.114(A)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 58,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 59,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.16",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 54,
+          "item": "Houston Ordinance Violation: 6-501.114(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -7160,19 +7257,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-301.11",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 33,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -7225,7 +7322,7 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 48,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -7317,20 +7414,20 @@
       "level": "High School",
       "violations": [
         {
-          "no": 56,
+          "no": 9,
           "item": "Houston Ordinance Violation: 4-602.11(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 52,
+          "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.12(A)",
+          "no": 53,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -7376,13 +7473,13 @@
       "violations": [
         {
           "no": 1,
-          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
+          "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 2,
-          "item": "Houston Ordinance Violation: 4-501.11(A)",
+          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
@@ -7414,19 +7511,19 @@
       "violations": [
         {
           "no": 1,
-          "item": "Houston Ordinance Violation: 2-401.11(A)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 2,
           "item": "Houston Ordinance Violation: 6-501.112",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 3,
+          "no": 2,
           "item": "Houston Ordinance Violation: 6-201.11",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 3,
+          "item": "Houston Ordinance Violation: 2-401.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -7548,20 +7645,20 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 6-101.11(A)(3)",
+          "no": 52,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 53,
+          "item": "Houston Ordinance Violation: 6-101.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -7638,25 +7735,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 38,
+          "no": 5,
           "item": "Houston Ordinance Violation: 4-602.11(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 39,
+          "no": 23,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 40,
+          "no": 29,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 41,
+          "no": 34,
           "item": "Houston Ordinance Violation: 6-501.18",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -7715,25 +7812,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 3,
+          "no": 1,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 4,
+          "no": 2,
           "item": "Houston Ordinance Violation: 6-501.112",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 5,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-501.18",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 6,
+          "no": 5,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -7766,19 +7863,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 52,
+          "no": 32,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 46,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 50,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -7837,7 +7934,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 45,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -7928,31 +8025,31 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 54,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-101.19",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -7985,13 +8082,13 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 55,
+          "no": 38,
           "item": "Houston Ordinance Violation: 3-304.12(E)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.114(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8076,74 +8173,74 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 13,
           "item": "Houston Ordinance Violation: TAC-228.31(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
-          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 53,
+          "no": 42,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 43,
+          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 44,
           "item": "Houston Ordinance Violation: 4-302.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-303.11(B)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 46,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 50,
           "item": "Houston Ordinance Violation: 5-203.13(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 5-501.113",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 59,
+          "no": 53,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 60,
+          "no": 54,
+          "item": "Houston Ordinance Violation: 5-501.113",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 55,
           "item": "Houston Ordinance Violation: 6-101.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 61,
-          "item": "Houston Ordinance Violation: 6-201.13(B)",
+          "no": 56,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 62,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 57,
+          "item": "Houston Ordinance Violation: 6-201.13(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -8188,19 +8285,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 44,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8324,7 +8421,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8559,19 +8656,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 50,
+          "no": 23,
           "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
+          "no": 31,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
+          "no": 46,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -8617,19 +8714,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 52,
-          "item": "Houston Ordinance Violation: TAC-228.31(a)",
-          "status": "Violation Corrected On Site",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 53,
+          "no": 9,
           "item": "Houston Ordinance Violation: 4-703.11(C)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 12,
+          "item": "Houston Ordinance Violation: TAC-228.31(a)",
+          "status": "Violation Corrected On Site",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8694,19 +8791,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 49,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-301.12(A)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 50,
+          "no": 38,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
+          "no": 43,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8805,25 +8902,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-301.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8869,19 +8966,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 54,
+          "no": 9,
           "item": "Houston Ordinance Violation: 4-602.11(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 37,
           "item": "Houston Ordinance Violation: 4-101.16",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -8941,14 +9038,14 @@
         },
         {
           "no": 2,
-          "item": "Houston Ordinance Violation: 4-101.11(B)",
-          "status": "Violation Repeat",
+          "item": "Houston Ordinance Violation: 4-501.11(A)",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 3,
-          "item": "Houston Ordinance Violation: 4-501.11(A)",
-          "status": "Violation",
+          "item": "Houston Ordinance Violation: 4-101.11(B)",
+          "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
@@ -9018,32 +9115,32 @@
       "violations": [
         {
           "no": 1,
-          "item": "Houston Ordinance Violation: 2-501.11",
-          "status": "Violation",
+          "item": "Houston Ordinance Violation: 3-501.16(A)(2)",
+          "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 2,
-          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 3,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
+          "no": 3,
+          "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
           "no": 4,
-          "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation Repeat",
+          "item": "Houston Ordinance Violation: 2-501.11",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 5,
-          "item": "Houston Ordinance Violation: 3-501.16(A)(2)",
-          "status": "Violation Corrected On Site",
+          "item": "Houston Ordinance Violation: 6-501.11",
+          "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -9061,19 +9158,19 @@
       "level": "High School",
       "violations": [
         {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 5-202.12(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -9106,50 +9203,50 @@
       "level": "High School",
       "violations": [
         {
-          "no": 52,
+          "no": 2,
+          "item": "Houston Ordinance Violation: 8-304.11(K)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 13,
           "item": "Houston Ordinance Violation: TAC-228.31(d)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
-          "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.16",
+          "no": 53,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 59,
-          "item": "Houston Ordinance Violation: 8-304.11(K)",
+          "no": 54,
+          "item": "Houston Ordinance Violation: 6-501.16",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -9259,14 +9356,14 @@
         },
         {
           "no": 4,
-          "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation",
+          "item": "Houston Ordinance Violation: 6-501.12(A)",
+          "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 5,
-          "item": "Houston Ordinance Violation: 6-501.12(A)",
-          "status": "Violation Repeat",
+          "item": "Houston Ordinance Violation: 6-501.11",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -9284,13 +9381,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 55,
+          "no": 6,
           "item": "Houston Ordinance Violation: 3-202.15",
           "status": "Violation Corrected On Site Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -9466,33 +9563,33 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 54,
-          "item": "Houston Ordinance Violation: 2-301.12(C)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-301.11",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation Repeat",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 57,
+          "item": "Houston Ordinance Violation: 2-301.12(C)",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -9510,19 +9607,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 52,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 49,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 50,
           "item": "Houston Ordinance Violation: 4-301.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -9575,13 +9672,13 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 51,
+          "no": 36,
           "item": "Houston Ordinance Violation: 4-903.11(A)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -9601,13 +9698,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 40,
           "item": "Houston Ordinance Violation: 4-501.12",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 49,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -9627,19 +9724,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 55,
+          "no": 3,
           "item": "Houston Ordinance Violation: 5-202.12(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -9659,32 +9756,32 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 54,
+          "no": 33,
           "item": "Houston Ordinance Violation: 6-501.111(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 52,
+          "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.12(A)",
+          "no": 53,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -10004,7 +10101,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 16,
           "item": "Houston Ordinance Violation: 3-501.17(A)",
           "status": "Violation Corrected On Site",
           "activity": "Reinspection (002)"
@@ -10070,19 +10167,19 @@
       "level": "High School",
       "violations": [
         {
-          "no": 43,
+          "no": 33,
           "item": "Houston Ordinance Violation: 4-101.19",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 44,
+          "no": 34,
           "item": "Houston Ordinance Violation: 4-202.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 45,
+          "no": 39,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -10135,13 +10232,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 55,
+          "no": 33,
           "item": "Houston Ordinance Violation: 3-305.11(B)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
@@ -10187,13 +10284,13 @@
       "level": "High School",
       "violations": [
         {
-          "no": 52,
+          "no": 29,
           "item": "Houston Ordinance Violation: 4-204.112(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -10272,19 +10369,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 55,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-903.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-203.14(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -10317,25 +10414,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 46,
+          "no": 29,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 47,
+          "no": 39,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 48,
+          "no": 44,
           "item": "Houston Ordinance Violation: 6-501.18",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 49,
+          "no": 45,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -10368,14 +10465,14 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 50,
-          "item": "Houston Ordinance Violation: 6-201.17(A)",
+          "no": 46,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 47,
+          "item": "Houston Ordinance Violation: 6-201.17(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         }
@@ -10465,32 +10562,32 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 2,
+          "item": "Houston Ordinance Violation: 8-304.11(A)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 13,
           "item": "Houston Ordinance Violation: TAC-228.31(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 32,
           "item": "Houston Ordinance Violation: 3-302.12",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 57,
-          "item": "Houston Ordinance Violation: 8-304.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -10705,62 +10802,62 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 48,
+          "no": 10,
           "item": "Houston Ordinance Violation: TAC-228.31(a)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 49,
+          "no": 21,
+          "item": "Houston Ordinance Violation: TAC-228.32",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 40,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 50,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-501.11(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
+          "no": 42,
           "item": "Houston Ordinance Violation: 4-302.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
+          "no": 49,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 50,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 53,
           "item": "Houston Ordinance Violation: COH-21-244(b)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 57,
-          "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -10876,7 +10973,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 91,
+          "no": 48,
           "item": "Houston Ordinance Violation: 4-204.112(A)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
@@ -10909,13 +11006,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-203.14(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -10968,7 +11065,7 @@
       "level": "High School",
       "violations": [
         {
-          "no": 55,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-402.12(E)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -10988,38 +11085,38 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 46,
+          "no": 1,
+          "item": "Houston Ordinance Violation: 8-304.11(A)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 11,
           "item": "Houston Ordinance Violation: TAC-228.31(b)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 47,
+          "no": 36,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 48,
+          "no": 39,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 49,
+          "no": 43,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 50,
+          "no": 46,
           "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 51,
-          "item": "Houston Ordinance Violation: 8-304.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -11038,7 +11135,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 2,
+          "no": 1,
           "item": "Houston Ordinance Violation: 6-301.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11115,7 +11212,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 57,
+          "no": 33,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11155,43 +11252,43 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 50,
-          "item": "Houston Ordinance Violation: 2-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 51,
+          "no": 31,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 53,
+          "no": 44,
+          "item": "Houston Ordinance Violation: 2-501.11",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 48,
           "item": "Houston Ordinance Violation: 6-501.19",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 50,
           "item": "Houston Ordinance Violation: 6-201.13(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11257,13 +11354,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 3,
           "item": "Houston Ordinance Violation: 5-202.12(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -11283,26 +11380,26 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-203.13(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.12(A)",
+          "no": 53,
+          "item": "Houston Ordinance Violation: 6-501.16",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 59,
-          "item": "Houston Ordinance Violation: 6-501.16",
+          "no": 54,
+          "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -11360,13 +11457,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 22,
           "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
+          "no": 28,
           "item": "Houston Ordinance Violation: 4-204.112(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11432,13 +11529,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 41,
           "item": "Houston Ordinance Violation: 4-903.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11471,31 +11568,31 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 54,
-          "item": "Houston Ordinance Violation: 6-202.15(A)",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 55,
+          "no": 33,
           "item": "Houston Ordinance Violation: 6-501.111(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 34,
+          "item": "Houston Ordinance Violation: 6-202.15(A)",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 46,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 49,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
+          "no": 52,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11631,25 +11728,25 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 38,
           "item": "Houston Ordinance Violation: 3-304.12(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 40,
           "item": "Houston Ordinance Violation: 4-903.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 49,
           "item": "Houston Ordinance Violation: 6-202.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 51,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -11766,7 +11863,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 21,
           "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11786,7 +11883,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 56,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
@@ -11839,19 +11936,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 55,
+          "no": 43,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -11976,13 +12073,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 30,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 49,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -12073,19 +12170,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 49,
-          "item": "Houston Ordinance Violation: TAC-228.32",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 50,
+          "no": 15,
           "item": "Houston Ordinance Violation: 3-501.18(B)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
+          "no": 22,
+          "item": "Houston Ordinance Violation: TAC-228.32",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 28,
           "item": "Houston Ordinance Violation: 4-204.112(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -12243,31 +12340,31 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 53,
+          "no": 13,
           "item": "Houston Ordinance Violation: TAC-228.31(a)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 54,
+          "no": 44,
           "item": "Houston Ordinance Violation: 4-302.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
+          "no": 48,
           "item": "Houston Ordinance Violation: 5-205.15",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 57,
+          "no": 52,
           "item": "Houston Ordinance Violation: 6-201.17(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -12333,7 +12430,13 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 49,
+          "no": 14,
+          "item": "Houston Ordinance Violation: 3-501.16(A)(1)",
+          "status": "Violation Corrected On Site",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 48,
           "item": "Houston Ordinance Violation: 2-401.11(A)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
@@ -12341,12 +12444,6 @@
         {
           "no": 50,
           "item": "Houston Ordinance Violation: 2-301.12(C)",
-          "status": "Violation Corrected On Site",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 51,
-          "item": "Houston Ordinance Violation: 3-501.16(A)(1)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         }
@@ -12365,56 +12462,56 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 44,
-          "item": "Houston Ordinance Violation: 4-101.19",
+          "no": 21,
+          "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 45,
+          "no": 35,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 46,
+          "no": 36,
+          "item": "Houston Ordinance Violation: 4-101.19",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 37,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 47,
+          "no": 39,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 48,
+          "no": 44,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 49,
+          "no": 45,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 50,
-          "item": "Houston Ordinance Violation: 6-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 51,
+          "no": 46,
           "item": "Houston Ordinance Violation: 6-501.16",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 52,
-          "item": "Houston Ordinance Violation: TAC-228.32",
+          "no": 47,
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -12609,39 +12706,39 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 54,
+          "no": 33,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 55,
+          "no": 45,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 56,
-          "item": "Houston Ordinance Violation: 5-501.11",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 57,
+          "no": 51,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 58,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "no": 52,
+          "item": "Houston Ordinance Violation: 5-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 59,
+          "no": 53,
           "item": "Houston Ordinance Violation: 6-501.12(A)",
           "status": "Violation Corrected On Site",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 54,
+          "item": "Houston Ordinance Violation: 6-501.11",
+          "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -12736,19 +12833,19 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 48,
+          "no": 13,
           "item": "Houston Ordinance Violation: 3-501.16(A)(1)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 49,
+          "no": 28,
           "item": "Houston Ordinance Violation: 4-204.112(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 50,
+          "no": 45,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -12775,32 +12872,32 @@
         },
         {
           "no": 2,
+          "item": "Houston Ordinance Violation: TAC-228.32",
+          "status": "Violation Corrected On Site",
+          "activity": "Routine Inspection (001)"
+        },
+        {
+          "no": 3,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 3,
+          "no": 4,
           "item": "Houston Ordinance Violation: 4-402.11(A)(3)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 4,
+          "no": 5,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 5,
+          "no": 6,
           "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 6,
-          "item": "Houston Ordinance Violation: TAC-228.32",
-          "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
         }
       ]
@@ -12974,13 +13071,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 48,
+          "no": 27,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation Repeat",
           "activity": "Complaint (003)"
         },
         {
-          "no": 49,
+          "no": 40,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation Repeat",
           "activity": "Complaint (003)"
@@ -13000,13 +13097,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 30,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation Repeat",
           "activity": "Complaint (003)"
         },
         {
-          "no": 52,
+          "no": 43,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Complaint (003)"
@@ -13026,13 +13123,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 29,
           "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Complaint (003)"
         },
         {
-          "no": 52,
+          "no": 43,
           "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation Repeat",
           "activity": "Complaint (003)"
@@ -13117,61 +13214,61 @@
       "violations": [
         {
           "no": 1,
-          "item": "Houston Ordinance Violation: 6-202.15(A)",
+          "item": "Houston Ordinance Violation: TAC-228.32",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 2,
-          "item": "Houston Ordinance Violation: 4-501.11(B)",
+          "item": "Houston Ordinance Violation: 6-202.15(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 3,
-          "item": "Houston Ordinance Violation: 4-601.11(C)",
+          "item": "Houston Ordinance Violation: 4-501.11(B)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 4,
-          "item": "Houston Ordinance Violation: 5-202.13",
+          "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 5,
-          "item": "Houston Ordinance Violation: 6-202.14",
+          "item": "Houston Ordinance Violation: 5-202.13",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 6,
-          "item": "Houston Ordinance Violation: 5-501.11",
+          "item": "Houston Ordinance Violation: 6-202.14",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 7,
-          "item": "Houston Ordinance Violation: 5-501.111",
-          "status": "Violation",
-          "activity": "Routine Inspection (001)"
-        },
-        {
-          "no": 8,
           "item": "Houston Ordinance Violation: 5-501.113",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
+          "no": 8,
+          "item": "Houston Ordinance Violation: 5-501.11",
+          "status": "Violation",
+          "activity": "Routine Inspection (001)"
+        },
+        {
           "no": 9,
-          "item": "Houston Ordinance Violation: 6-501.11",
+          "item": "Houston Ordinance Violation: 5-501.111",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
           "no": 10,
-          "item": "Houston Ordinance Violation: 6-304.11",
+          "item": "Houston Ordinance Violation: 6-501.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
@@ -13183,7 +13280,7 @@
         },
         {
           "no": 12,
-          "item": "Houston Ordinance Violation: TAC-228.32",
+          "item": "Houston Ordinance Violation: 6-304.11",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         }
@@ -13268,7 +13365,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 51,
+          "no": 20,
           "item": "Houston Ordinance Violation: 7-102.11",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
@@ -13444,13 +13541,13 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 50,
+          "no": 37,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 51,
+          "no": 45,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -13470,7 +13567,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 46,
+          "no": 13,
           "item": "Houston Ordinance Violation: 3-501.16(A)(1)",
           "status": "Violation Corrected On Site",
           "activity": "Routine Inspection (001)"
@@ -13619,19 +13716,19 @@
       "level": "Middle / Jr. High",
       "violations": [
         {
-          "no": 46,
+          "no": 35,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 47,
+          "no": 37,
           "item": "Houston Ordinance Violation: 4-601.11(C)",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
         },
         {
-          "no": 48,
+          "no": 42,
           "item": "Houston Ordinance Violation: 5-501.114",
           "status": "Violation",
           "activity": "Routine Inspection (001)"
@@ -13677,7 +13774,7 @@
       "level": "Elementary",
       "violations": [
         {
-          "no": 52,
+          "no": 38,
           "item": "Houston Ordinance Violation: 4-501.11(A)",
           "status": "Violation Repeat",
           "activity": "Routine Inspection (001)"

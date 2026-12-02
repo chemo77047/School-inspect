@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:25:52+00:00",
+ "generated_at": "2026-12-02T12:53:44+00:00",
  "source": "latest day per facility, bundled from inspections.json",
  "record_count": 474,
  "records": [
@@ -303,6 +303,19 @@
    "inspection_id": "C31494DB-96F2-44DD-940B1BD4F196835C"
   },
   {
+   "facility_id": "65",
+   "campus": "WOLFE ELEMENTARY SCHOOL",
+   "address": "502 ADDICKS HOWELL RD HOUSTON TX",
+   "zip": "77079",
+   "site": "PREMISES",
+   "level": "Elementary",
+   "date": "2026-11-04",
+   "status": "OPEN",
+   "violation_count": 0,
+   "inspections_that_day": 2,
+   "inspection_id": "87BC2260-C49B-D31A-C5061CC2BEE75B48"
+  },
+  {
    "facility_id": "3E97FCFE-C4DB-7243-6C9D6EFD469ECF77",
    "campus": "WEST FORK HIGH SCHOOL",
    "address": "180 SORTERS MCCLELLAN RD KINGWOOD TX",
@@ -327,6 +340,19 @@
    "violation_count": 1,
    "inspections_that_day": 2,
    "inspection_id": "8A45F2A0-F851-DCC1-413B51B874BF842A"
+  },
+  {
+   "facility_id": "11650",
+   "campus": "STRATFORD SR HIGH SCHOOL",
+   "address": "14555 FERN HOUSTON TX",
+   "zip": "77079",
+   "site": "Kitchen",
+   "level": "High School",
+   "date": "2026-11-04",
+   "status": "OPEN",
+   "violation_count": 3,
+   "inspections_that_day": 2,
+   "inspection_id": "8B59E974-D5A4-FDB3-BCFF6CA4E71ED2A9"
   },
   {
    "facility_id": "974CE3FF-DCCD-23D3-A31814B50F865DAC",
@@ -5204,19 +5230,6 @@
    "inspection_id": "0E95C399-ACEA-FA3F-9389A989CEE45DA6"
   },
   {
-   "facility_id": "65",
-   "campus": "WOLFE ELEMENTARY SCHOOL",
-   "address": "502 ADDICKS HOWELL RD HOUSTON TX",
-   "zip": "77079",
-   "site": "PREMISES",
-   "level": "Elementary",
-   "date": "2026-03-19",
-   "status": "OPEN",
-   "violation_count": 0,
-   "inspections_that_day": 2,
-   "inspection_id": "4118A16A-FD9F-F838-E366ED5F798CD27D"
-  },
-  {
    "facility_id": "11506",
    "campus": "RIVER OAKS ELEMENTARY SCHOOL",
    "address": "2008 KIRBY DR HOUSTON TX",
@@ -5449,19 +5462,6 @@
    "violation_count": 2,
    "inspections_that_day": 1,
    "inspection_id": "6DEF171C-E8FC-F993-82F0560DA6D8C3EC"
-  },
-  {
-   "facility_id": "11650",
-   "campus": "STRATFORD SR HIGH SCHOOL",
-   "address": "14555 FERN HOUSTON TX",
-   "zip": "77079",
-   "site": "Kitchen",
-   "level": "High School",
-   "date": "2026-02-23",
-   "status": "OPEN",
-   "violation_count": 2,
-   "inspections_that_day": 2,
-   "inspection_id": "72456EF7-A27F-F254-37F050EF0138A481"
   },
   {
    "facility_id": "54952",
